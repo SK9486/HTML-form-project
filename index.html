@@ -39,10 +39,18 @@
         <input type="number" id="num" pattern=".*ed" required>
         <br>
         <span>Add a Heading :</span>
-        <input type="radio" value="yes" name="answer" id="yes" required>
+        <input type="radio" value="yes" name="answer" id="yes" checked required>
         <label for="yes">Yes</label>
-         <input type="radio" value="no" name="answer" id="no" required>
+         <input type="radio" value="no" name="answer" id="no" >
         <label for="no">No</label>
+        <br>
+        <label for="speed">Speed Selector :</label>
+        <select id="speed" name="speed">
+          <option value="faster">Faster</option>
+          <option value="slower">Slower</option>
+          <option value="quicker">Quicker</option>
+          <option value="speedier">Speedier</option>
+        </select ">
         <br>
         <!-- BUTTON -->
         <button type="submit">Form My Story!</button>
