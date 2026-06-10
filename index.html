@@ -44,13 +44,22 @@
          <input type="radio" value="no" name="answer" id="no" >
         <label for="no">No</label>
         <br>
-        <label for="speed">Speed Selector :</label>
+        <label for="speed">Relative speed :</label>
         <select id="speed" name="speed">
           <option value="faster">Faster</option>
           <option value="slower">Slower</option>
           <option value="quicker">Quicker</option>
           <option value="speedier">Speedier</option>
         </select ">
+        <br>
+        <label for="quote">Motivational Quote:</label>
+        <input id="quote" name="quote" list="quotes" type="text" required>
+        <datalist id="quotes">
+          <option value="Winner gets ice cream!">
+          <option value="Never give up!">
+          <option value="Keep moving forward!">
+          <option value="Believe in yourself!">
+        </datalist>
         <br>
         <!-- BUTTON -->
         <button type="submit">Form My Story!</button>
